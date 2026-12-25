@@ -1,0 +1,15 @@
+# Binaries
+/quick-http-probe-qmw
+/qhp
+*.exe
+*.test
+*.out
+
+# Coverage and profiles
+coverage.txt
+*.prof
+
+# Editor / OS files
+.DS_Store
+.idea/
+.vscode/
